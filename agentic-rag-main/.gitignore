@@ -1,0 +1,49 @@
+# Databases and Storage
+chroma_db/
+chroma_ollama/
+qdrant_storage/
+
+# Python artifacts
+venv/
+env/
+ENV/
+.venv/
+__pycache__/
+*.py[cod]
+*.pkl
+*.jsonl
+
+# Models/Eggs
+*.egg-info/
+.eggs/
+
+# Node/Frontend
+node_modules/
+**/node_modules/
+dist/
+dist-*
+build/
+.next/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment and Logs
+.env
+.env*
+!.env.example
+logs/
+*.log
+
+# Project specific data
+data/uploads/*
+data/extracted/*
+
+# Misc
+.pytest_cache/
+.coverage
+htmlcov/
+.DS_Store

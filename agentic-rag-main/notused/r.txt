@@ -1,0 +1,11 @@
+
+requests>=2.31          # talk to Ollama REST API
+pydantic>=2.5           # input validation for tools
+jsonlines>=4.0          # stream your chapter6a.jsonl
+networkx>=3.2           # symbolic graph (exclusions, deps)
+chromadb>=0.4.22        # vector store (pure-PyPI wheel)
+
+# ---------- optional but handy ----------
+python-dotenv>=1.0      # keeps OLLAMA_HOST in .env
+typer>=0.9              # nice CLI for ingest scripts
+rich>=13.7              # coloured logs / tables

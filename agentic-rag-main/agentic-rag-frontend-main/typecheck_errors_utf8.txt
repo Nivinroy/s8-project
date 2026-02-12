@@ -1,0 +1,8 @@
+﻿
+> vite-react-typescript-starter@0.0.0 typecheck
+> tsc --noEmit -p tsconfig.app.json
+
+src/components/ChatMessage.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/Sidebar.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/TypingIndicator.tsx(1,1): error TS6133: 'React' is declared but its value is never read.
+src/components/WelcomeScreen.tsx(1,1): error TS6133: 'React' is declared but its value is never read.

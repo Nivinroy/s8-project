@@ -1,0 +1,1827 @@
+[
+  {
+    "section_id": "80A",
+    "title": "General provisions relating to deductions under Chapter VI-A",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual",
+      "HUF",
+      "company",
+      "co-operative society",
+      "producer_company",
+      "association of persons",
+      "body of individuals"
+    ],
+    "available_in_new_regime": true,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [
+      "10A",
+      "10AA",
+      "10B",
+      "10BA",
+      "35AD"
+    ],
+    "co_claimable_with": [],
+    "conditions": [
+      "This is a governing section that sets rules for other deductions; it applies under New Regime only insofar as allowed deductions (like 80JJAA, 80CCD(2)) are claimed.",
+      "Aggregate deductions under Chapter VI-A cannot exceed Gross Total Income (GTI).",
+      "Deductions are not allowed from Long Term Capital Gains (LTCG), Short Term Capital Gains u/s 111A, and special rate incomes.",
+      "Prohibits double deduction: If a deduction is allowed under section 10A/10AA/10B/10BA or heading 'C' (e.g., 80-IA), it cannot be claimed again under any other provision.",
+      "Transfer pricing: Transactions between eligible businesses and other businesses of the assessee must be at Market Value (Arm's Length Price).",
+      "Member Restriction: If an AOP/BOI claims a deduction, its members cannot claim a deduction for the same income in their individual capacity."
+    ],
+    "keywords": [
+      "gross total income",
+      "deduction limit",
+      "double deduction",
+      "market value",
+      "arm's length price",
+      "chapter vi-a rules"
+    ]
+  },
+  {
+    "section_id": "80AB",
+    "title": "Computation of income for purposes of deductions under Chapter VI-A, heading C",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual",
+      "HUF",
+      "company",
+      "co-operative society",
+      "association of persons"
+    ],
+    "available_in_new_regime": true,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Defines 'Gross Total Income' for the purpose of profit-linked deductions (Heading C).",
+      "The deduction is limited to the income of that specific nature computed in accordance with the Act (net of expenses), not the gross receipts.",
+      "Income must be included in the Gross Total Income of the assessee to be eligible for deduction."
+    ],
+    "keywords": [
+      "income computation",
+      "net income",
+      "gross total income",
+      "heading c deductions"
+    ]
+  },
+  {
+    "section_id": "80AC",
+    "title": "Condition for claiming deductions: Filing of return within due date",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "all_assessees"
+    ],
+    "available_in_new_regime": true,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Mandatory condition: Return of Income (ITR) must be furnished on or before the due date specified under section 139(1).",
+      "Failure to file ITR by due date results in 100% disallowance of deductions.",
+      "Applicable to deductions under Heading C: Sections 80-IA to 80RRB (including 80-IAC, 80-IBA, 80JJA, 80JJAA, 80LA, 80P, etc.)."
+    ],
+    "keywords": [
+      "return filing",
+      "due date",
+      "139(1)",
+      "mandatory filing",
+      "disallowance"
+    ]
+  },
+  {
+    "section_id": "80C",
+    "title": "Deduction in respect of life insurance premium, deferred annuity, contributions to provident fund, etc.",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual",
+      "HUF"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 150000,
+    "dependencies": [
+      "80CCE"
+    ],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80CCC",
+      "80CCD(1)",
+      "80CCD(1B)",
+      "80D",
+      "80U"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Maximum aggregate deduction of ₹1,50,000 combined with 80CCC and 80CCD(1) (u/s 80CCE).",
+      "Life Insurance: Premium paid for self, spouse, or children. Deduction limited to 10% of Sum Assured (15% for disability) for policies issued after 01.04.2012.",
+      "PPF/EPF: Contribution to Public Provident Fund or Recognized Provident Fund.",
+      "Tuition Fees: For max 2 children, full-time education in India (tuition fees only, no donations).",
+      "Housing Loan Repayment: Principal repayment for residential house property (stamp duty/registration fees also eligible).",
+      "Sukanya Samriddhi Yojana: Contributions eligible.",
+      "Fixed Deposits: 5-year Tax Saving FD with Scheduled Bank or Post Office.",
+      "Lock-in periods: 3 years for ELSS/ULIP (minimum), 5 years for FDs/SCSS/Housing.",
+      "Cost of purchase/construction of residential house must not be transferred within 5 years."
+    ],
+    "keywords": [
+      "LIC",
+      "PPF",
+      "tuition fees",
+      "housing loan principal",
+      "ELSS",
+      "sukanya samriddhi",
+      "stamp duty",
+      "1.5 lakh limit"
+    ]
+  },
+  {
+    "section_id": "80CCA",
+    "title": "Deduction in respect of deposits under notified schemes and annuity plans of LIC (Repealed)",
+    "active": false,
+    "valid_upto_ay": "1992-93",
+    "applicable_to": [
+      "individual",
+      "HUF"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Repealed Section: No deduction allowed for deposits made on or after 1st April 1992.",
+      "Any principal or interest withdrawn from such old schemes is deemed as income in the year of withdrawal."
+    ],
+    "keywords": [
+      "repealed",
+      "jeevan dhara",
+      "jeevan akshay",
+      "notified scheme"
+    ]
+  }
+]
+[
+  {
+    "section_id": "80CCB",
+    "title": "Deduction in respect of investment in Equity Linked Savings Scheme (Repealed)",
+    "active": false,
+    "valid_upto_ay": "1992-93",
+    "applicable_to": [
+      "individual",
+      "HUF"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 10000,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Repealed Section: Applicable only for investments made before April 1, 1992.",
+      "Any principal returned or units repurchased are deemed as taxable income in the year of receipt."
+    ],
+    "keywords": [
+      "ELSS",
+      "repealed",
+      "UTI",
+      "pre-1992"
+    ]
+  },
+  {
+    "section_id": "80CCC",
+    "title": "Deduction in respect of contribution to certain pension funds",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 150000,
+    "dependencies": [
+      "80CCE"
+    ],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80C",
+      "80CCD(1)",
+      "80D"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Deduction for payment to annuity plan of LIC or other insurer for receiving pension (u/s 10(23AAB)).",
+      "Subject to the aggregate limit of ₹1,50,000 under Section 80CCE.",
+      "Surrender value or pension received is taxable in the year of receipt."
+    ],
+    "keywords": [
+      "pension fund",
+      "annuity",
+      "LIC",
+      "retirement",
+      "80CCE"
+    ]
+  },
+  {
+    "section_id": "80CCD(1)",
+    "title": "Deduction in respect of contribution to National Pension System (NPS) - Employee/Self",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 150000,
+    "dependencies": [
+      "80CCE"
+    ],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80C",
+      "80CCD(1B)",
+      "80CCD(2)"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Salaried Employees: Deduction limited to 10% of Salary (Basic + DA).",
+      "Self-Employed: Deduction limited to 20% of Gross Total Income.",
+      "Subject to the aggregate limit of ₹1,50,000 under Section 80CCE."
+    ],
+    "keywords": [
+      "NPS",
+      "salary limit",
+      "10 percent",
+      "20 percent",
+      "tier 1"
+    ]
+  },
+  {
+    "section_id": "80CCD(1B)",
+    "title": "Deduction in respect of contribution to National Pension System (NPS) - Additional",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 50000,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80C",
+      "80CCD(1)",
+      "80CCD(2)"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Additional deduction up to ₹50,000 (over and above 80CCE limit).",
+      "Parents/Guardians can contribute to a minor's NPS account (NPS Vatsalya) and claim this deduction (effective AY 2026-27).",
+      "Total deduction for self and minor's account combined cannot exceed ₹50,000."
+    ],
+    "keywords": [
+      "NPS additional",
+      "50000 limit",
+      "exclusive deduction",
+      "NPS Vatsalya",
+      "minor NPS"
+    ]
+  },
+  {
+    "section_id": "80CCD(2)",
+    "title": "Deduction in respect of contribution to National Pension System (NPS) - Employer",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual"
+    ],
+    "available_in_new_regime": true,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80C",
+      "80CCD(1)",
+      "80CCD(1B)"
+    ],
+    "conditions": [
+      "Available under BOTH Old and New Tax Regimes.",
+      "New Tax Regime Limit: 14% of Salary (Basic + DA) for ALL employees (Govt and Private Sector).",
+      "Old Tax Regime Limit: 14% for Central/State Govt employees; 10% for Private Sector employees.",
+      "Deduction is for employer's contribution to employee's NPS account."
+    ],
+    "keywords": [
+      "employer NPS",
+      "corporate NPS",
+      "14 percent",
+      "10 percent",
+      "salary structure"
+    ]
+  },
+  {
+    "section_id": "80CCE",
+    "title": "Overall ceiling on deductions under sections 80C, 80CCC and 80CCD(1)",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 150000,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80CCD(1B)",
+      "80CCD(2)",
+      "80D"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "The aggregate amount of deductions under 80C, 80CCC, and 80CCD(1) shall not exceed ₹1,50,000.",
+      "Does not restrict deductions under 80CCD(1B) (Additional ₹50k) or 80CCD(2) (Employer contribution)."
+    ],
+    "keywords": [
+      "deduction limit",
+      "1.5 lakh limit",
+      "aggregate cap",
+      "tax saving"
+    ]
+  },
+  {
+    "section_id": "80CCF",
+    "title": "Deduction in respect of subscription to long-term infrastructure bonds (Repealed)",
+    "active": false,
+    "valid_upto_ay": "2012-13",
+    "applicable_to": [
+      "individual",
+      "HUF"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 20000,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Repealed Section: Applicable only for AY 2011-12 and 2012-13.",
+      "Allowed deduction for subscription to notified long-term infrastructure bonds up to ₹20,000."
+    ],
+    "keywords": [
+      "infrastructure bonds",
+      "repealed",
+      "20k limit"
+    ]
+  }
+]
+[
+  {
+    "section_id": "80CCF",
+    "title": "Deduction in respect of subscription to long-term infrastructure bonds (Repealed)",
+    "active": false,
+    "valid_upto_ay": "2012-13",
+    "applicable_to": [
+      "individual",
+      "HUF"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 20000,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Repealed Section: Applicable only for AY 2011-12 and 2012-13.",
+      "Allowed deduction for subscription to notified long-term infrastructure bonds up to ₹20,000.",
+      "Not available for any current assessment years."
+    ],
+    "keywords": [
+      "infrastructure bonds",
+      "repealed",
+      "20k limit"
+    ]
+  },
+  {
+    "section_id": "80CCH",
+    "title": "Deduction in respect of contribution to Agnipath Scheme",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual"
+    ],
+    "available_in_new_regime": true,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80C",
+      "80CCC",
+      "80CCD(1)",
+      "80CCD(1B)",
+      "80D"
+    ],
+    "conditions": [
+      "Available under BOTH Old and New Tax Regimes.",
+      "Applicable to individuals enrolled in the Agnipath Scheme (Agniveers) on or after 01.11.2022.",
+      "Deduction allowed for: (a) Amount paid by Agniveer to the Agniveer Corpus Fund, AND (b) Amount contributed by the Central Government to the account.",
+      "The entire accumulated corpus received on maturity is exempt under Section 10(12C)."
+    ],
+    "keywords": [
+      "agniveer",
+      "agnipath",
+      "defence",
+      "corpus fund",
+      "new regime"
+    ]
+  },
+  {
+    "section_id": "80D",
+    "title": "Deduction in respect of health insurance premia",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual",
+      "HUF"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 100000,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80C",
+      "80DDB"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Deduction Limits: Self/Spouse/Children - ₹25,000 (₹50,000 if self/spouse is Senior Citizen).",
+      "Additional Deduction for Parents: ₹25,000 (₹50,000 if parent is Senior Citizen).",
+      "Preventive Health Check-up: Maximum ₹5,000 (within the overall limits of ₹25k/₹50k).",
+      "Medical Expenditure: Allowed up to ₹50,000 for Senior Citizens (60+ years) who do not have any health insurance.",
+      "Mode of Payment: Premium must be paid by any mode other than cash. Preventive check-up can be paid in cash.",
+      "Lump Sum Payment: Deduction for multi-year policies is allowed proportionately over the policy term."
+    ],
+    "keywords": [
+      "mediclaim",
+      "health insurance",
+      "preventive checkup",
+      "senior citizen",
+      "parents",
+      "medical expenditure"
+    ]
+  },
+  {
+    "section_id": "80DD",
+    "title": "Deduction in respect of maintenance including medical treatment of a dependant who is a person with disability",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual",
+      "HUF"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 125000,
+    "dependencies": [],
+    "mutual_exclusions": [
+      "80U"
+    ],
+    "co_claimable_with": [
+      "80C",
+      "80D"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Eligible Assessee: Resident Individual or HUF.",
+      "Eligible Dependant: Spouse, children, parents, brothers, or sisters (for Individual); Member (for HUF).",
+      "Disability: Minimum 40% disability certified by medical authority.",
+      "Deduction Amount: Flat ₹75,000 for normal disability (40%-79%).",
+      "Severe Disability: Flat ₹1,25,000 for severe disability (80% or more).",
+      "Requirement: Expenditure must be incurred for medical treatment, nursing, training, rehabilitation OR deposit in specified schemes (LIC/UTI) for maintenance of dependent.",
+      "Restriction: Dependant must not have claimed deduction under Section 80U."
+    ],
+    "keywords": [
+      "dependant disability",
+      "disabled relative",
+      "severe disability",
+      "flat deduction",
+      "rehabilitation"
+    ]
+  },
+  {
+    "section_id": "80DDB",
+    "title": "Deduction in respect of medical treatment for specified diseases",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual",
+      "HUF"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 100000,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80C",
+      "80D"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Applicable for treatment of specified diseases (Rule 11DD) like Cancer, Neurological diseases (Parkinson's, Dementia), Chronic Renal failure, Hemophilia, Thalassemia, AIDS.",
+      "Deduction Amount: Actual expenses incurred OR ₹40,000, whichever is less.",
+      "Senior Citizen Limit: For patients aged 60 or above, the limit is Actual expenses OR ₹1,00,000, whichever is less.",
+      "Reduction: The deduction amount is reduced by any amount received from an insurer or reimbursed by an employer.",
+      "Documentation: Prescription from a specialist doctor (e.g., Neurologist, Oncologist, Urologist) is mandatory."
+    ],
+    "keywords": [
+      "critical illness",
+      "cancer",
+      "neurological",
+      "specified disease",
+      "medical expenses",
+      "senior citizen limit"
+    ]
+  }
+]
+[
+  {
+    "section_id": "80E",
+    "title": "Deduction in respect of interest on loan taken for higher education",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80C",
+      "80D"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Deduction is for Interest portion of the loan only (Principal repayment is NOT deductible).",
+      "Loan must be from a Financial Institution or Approved Charitable Institution (Loans from friends/family not eligible).",
+      "Purpose: Higher education (after Senior Secondary/12th) for Self, Spouse, Children, or Student for whom assessee is Legal Guardian.",
+      "Period: Available for max 8 Assessment Years (Initial year + 7 years) or until interest is fully paid, whichever is earlier.",
+      "No monetary upper limit on the deduction amount."
+    ],
+    "keywords": [
+      "education loan",
+      "interest deduction",
+      "higher studies",
+      "8 years",
+      "no limit"
+    ]
+  },
+  {
+    "section_id": "80EE",
+    "title": "Deduction in respect of interest on loan for residential house property (FY 2016-17 Scheme)",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 50000,
+    "dependencies": [],
+    "mutual_exclusions": [
+      "80EEA"
+    ],
+    "co_claimable_with": [
+      "24(b)",
+      "80C"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Sanction Window: Loan must have been sanctioned between 01.04.2016 and 31.03.2017.",
+      "Property Value: Must not exceed ₹50 Lakhs.",
+      "Loan Amount: Must not exceed ₹35 Lakhs.",
+      "Assessee must be a First-Time Home Buyer as on the date of sanction.",
+      "Deduction is over and above the ₹2 Lakh limit under Section 24(b)."
+    ],
+    "keywords": [
+      "home loan interest",
+      "50k limit",
+      "first time buyer",
+      "old scheme",
+      "2016-17"
+    ]
+  },
+  {
+    "section_id": "80EEA",
+    "title": "Deduction in respect of interest on loan for affordable residential house property",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 150000,
+    "dependencies": [],
+    "mutual_exclusions": [
+      "80EE"
+    ],
+    "co_claimable_with": [
+      "24(b)",
+      "80C"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Sanction Window: Loan must have been sanctioned between 01.04.2019 and 31.03.2022.",
+      "Stamp Duty Value (SDV): Must not exceed ₹45 Lakhs.",
+      "Assessee must be a First-Time Home Buyer as on the date of sanction.",
+      "Carpet Area limits apply for 'affordable housing' definition (60 sqm in metros / 90 sqm in non-metros).",
+      "Deduction is over and above the ₹2 Lakh limit under Section 24(b)."
+    ],
+    "keywords": [
+      "affordable housing",
+      "home loan interest",
+      "1.5 lakh limit",
+      "first time buyer",
+      "additional deduction"
+    ]
+  },
+  {
+    "section_id": "80EEB",
+    "title": "Deduction in respect of interest on loan for purchase of electric vehicle",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 150000,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80C",
+      "80D"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Sanction Window: Loan must have been sanctioned between 01.04.2019 and 31.03.2023.",
+      "Purpose: Purchase of Electric Vehicle (EV) for personal or business use.",
+      "Deduction is allowed on Interest paid.",
+      "If claimed as business expense, no deduction allowed under this section."
+    ],
+    "keywords": [
+      "electric vehicle",
+      "EV loan",
+      "green tax",
+      "1.5 lakh limit",
+      "interest deduction"
+    ]
+  },
+  {
+    "section_id": "80G",
+    "title": "Deduction in respect of donations to certain funds, charitable institutions, etc.",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "all_assessees"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80C",
+      "80D"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Cash Donation Limit: Maximum ₹2,000 allowed in cash; amounts above this must be via non-cash modes.",
+      "Category 1 (100% Deduction, No Limit): National Defence Fund, PM National Relief Fund, etc.",
+      "Category 2 (50% Deduction, No Limit): PM Drought Relief Fund, Jawaharlal Nehru Memorial Fund, etc.",
+      "Category 3 (100% Deduction, Subject to 10% of ATI): Government/Local Authority for Family Planning.",
+      "Category 4 (50% Deduction, Subject to 10% of ATI): Other approved charitable trusts/institutions (e.g., temples, mosques, churches, NGOs).",
+      "ATI = Adjusted Total Income (Gross Total Income minus other deductions and capital gains)."
+    ],
+    "keywords": [
+      "donation",
+      "charity",
+      "PMNRF",
+      "NGO",
+      "50 percent deduction",
+      "100 percent deduction"
+    ]
+  }
+]
+[
+  {
+    "section_id": "80GG",
+    "title": "Deduction in respect of rents paid",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 60000,
+    "dependencies": [],
+    "mutual_exclusions": [
+      "10(13A)"
+    ],
+    "co_claimable_with": [
+      "80C",
+      "80D"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Available to self-employed individuals or salaried employees who do NOT receive HRA.",
+      "Assessee, spouse, minor child, or HUF must NOT own residential accommodation at the place of employment.",
+      "Assessee must NOT own a self-occupied property at any other place.",
+      "Deduction is the LEAST of: (a) ₹5,000 per month, (b) 25% of Adjusted Total Income, (c) Rent paid minus 10% of Adjusted Total Income.",
+      "Form 10BA declaration is mandatory."
+    ],
+    "keywords": [
+      "rent deduction",
+      "no HRA",
+      "self employed rent",
+      "10BA",
+      "60k limit"
+    ]
+  },
+  {
+    "section_id": "80GGA",
+    "title": "Deduction in respect of certain donations for scientific research or rural development",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "all_assessees"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Assessee must NOT have income from 'Profits and Gains of Business or Profession' (PGBP).",
+      "Donations to approved Research Associations, Universities, Colleges for scientific/social/statistical research (u/s 35(1)(ii)/(iii)).",
+      "Donations for Rural Development (u/s 35CCA) or National Urban Poverty Eradication Fund.",
+      "Cash donations exceeding ₹2,000 are not eligible (must be via cheque, draft, etc.)."
+    ],
+    "keywords": [
+      "scientific research",
+      "rural development",
+      "donation",
+      "non-business income",
+      "research association"
+    ]
+  },
+  {
+    "section_id": "80GGB",
+    "title": "Deduction in respect of contributions given by companies to political parties",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "company"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Not available if company opts for New Tax Regime u/s 115BAA or 115BAB.",
+      "Applicable to Indian Companies only.",
+      "Contribution to a registered Political Party or Electoral Trust.",
+      "Mode of Payment: Must be any mode OTHER THAN CASH.",
+      "Advertisement expenditure in political party souvenir/brochure is also eligible (unlike u/s 37(2B) where it is disallowed)."
+    ],
+    "keywords": [
+      "political donation",
+      "corporate donation",
+      "electoral trust",
+      "non-cash",
+      "indian company"
+    ]
+  },
+  {
+    "section_id": "80GGC",
+    "title": "Deduction in respect of contributions given by any person to political parties",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual",
+      "HUF",
+      "firm",
+      "AOP",
+      "BOI"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80C",
+      "80D"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Applicable to any person EXCEPT local authority and artificial juridical person funded by Govt.",
+      "Contribution to a registered Political Party or Electoral Trust.",
+      "Mode of Payment: Must be any mode OTHER THAN CASH.",
+      "No upper monetary limit (restricted to Gross Total Income)."
+    ],
+    "keywords": [
+      "political donation",
+      "individual donor",
+      "electoral trust",
+      "non-cash",
+      "tax deduction"
+    ]
+  },
+  {
+    "section_id": "80HH",
+    "title": "Deduction in respect of profits and gains from newly established industrial undertakings or hotel business in backward areas (Repealed)",
+    "active": false,
+    "valid_upto_ay": "1999-2000",
+    "applicable_to": [
+      "individual",
+      "HUF",
+      "company",
+      "firm"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [
+      "80HHA",
+      "80I"
+    ],
+    "co_claimable_with": [],
+    "conditions": [
+      "Repealed/Inoperative Section.",
+      "Applied to units established in backward areas before April 1, 1990.",
+      "Benefit period was 10 years, which has expired for all eligible units."
+    ],
+    "keywords": [
+      "repealed",
+      "backward area",
+      "hotel business",
+      "industrial undertaking"
+    ]
+  }
+]
+[
+  {
+    "section_id": "80HHA",
+    "title": "Deduction in respect of profits and gains from small-scale industrial undertakings in rural areas (Repealed)",
+    "active": false,
+    "valid_upto_ay": "1999-2000",
+    "applicable_to": [
+      "individual",
+      "HUF",
+      "company",
+      "firm",
+      "co-operative society"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [
+      "80HH",
+      "80I",
+      "80J"
+    ],
+    "co_claimable_with": [],
+    "conditions": [
+      "Repealed/Inoperative Section.",
+      "Applied to small-scale industrial undertakings established in rural areas before April 1, 1990.",
+      "Benefit period was 10 years, which has expired for all eligible units."
+    ],
+    "keywords": [
+      "repealed",
+      "small scale industry",
+      "rural area",
+      "industrial undertaking"
+    ]
+  },
+  {
+    "section_id": "80HHB",
+    "title": "Deduction in respect of profits from execution of foreign projects (Repealed)",
+    "active": false,
+    "valid_upto_ay": "2004-05",
+    "applicable_to": [
+      "company",
+      "individual",
+      "HUF",
+      "firm"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Sunset Section: No deduction allowed from Assessment Year 2005-06 onwards.",
+      "Applied to profits from foreign projects (construction, assembly, etc.) remitted to India in convertible foreign exchange.",
+      "Deduction was phased out: 40% (AY 2001-02) to 10% (AY 2004-05), then 0%."
+    ],
+    "keywords": [
+      "foreign project",
+      "convertible foreign exchange",
+      "repealed",
+      "construction"
+    ]
+  },
+  {
+    "section_id": "80HHBA",
+    "title": "Deduction in respect of profits from execution of World Bank-aided housing projects (Repealed)",
+    "active": false,
+    "valid_upto_ay": "2004-05",
+    "applicable_to": [
+      "company",
+      "individual",
+      "HUF",
+      "firm"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Sunset Section: No deduction allowed from Assessment Year 2005-06 onwards.",
+      "Applied to World Bank-aided housing projects in India awarded via global tender.",
+      "Deduction was phased out: 40% (AY 2001-02) to 10% (AY 2004-05), then 0%."
+    ],
+    "keywords": [
+      "world bank",
+      "housing project",
+      "global tender",
+      "repealed"
+    ]
+  },
+  {
+    "section_id": "80HHC",
+    "title": "Deduction in respect of profits from export of goods or merchandise (Repealed)",
+    "active": false,
+    "valid_upto_ay": "2004-05",
+    "applicable_to": [
+      "company",
+      "individual",
+      "HUF",
+      "firm"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Sunset Section: No deduction allowed from Assessment Year 2005-06 onwards.",
+      "Applied to export of goods/merchandise (excluding mineral oil/ores).",
+      "Requires export proceeds to be brought into India in convertible foreign exchange.",
+      "Deduction was phased out: 80% (AY 2001-02) to 30% (AY 2004-05), then 0%."
+    ],
+    "keywords": [
+      "export profit",
+      "convertible foreign exchange",
+      "repealed",
+      "trading goods"
+    ]
+  },
+  {
+    "section_id": "80HHD",
+    "title": "Deduction in respect of profits from services provided to foreign tourists (Repealed)",
+    "active": false,
+    "valid_upto_ay": "2004-05",
+    "applicable_to": [
+      "company",
+      "individual",
+      "HUF",
+      "firm"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Sunset Section: No deduction allowed from Assessment Year 2005-06 onwards.",
+      "Applied to hotels, tour operators, and travel agents earning convertible foreign exchange from foreign tourists.",
+      "Deduction was phased out: 40% (AY 2001-02) to 15% (AY 2004-05), then 0%."
+    ],
+    "keywords": [
+      "foreign tourists",
+      "hotel business",
+      "tour operator",
+      "repealed",
+      "forex income"
+    ]
+  }
+]
+[
+  {
+    "section_id": "80HHE",
+    "title": "Deduction in respect of profits from export of computer software and related technical services (Repealed)",
+    "active": false,
+    "valid_upto_ay": "2004-05",
+    "applicable_to": [
+      "company",
+      "individual",
+      "HUF",
+      "firm"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Sunset Section: No deduction allowed from Assessment Year 2005-06 onwards.",
+      "Applied to export of computer software or providing technical services outside India.",
+      "Deduction was phased out: 80% (AY 2001-02) to 30% (AY 2004-05), then 0%."
+    ],
+    "keywords": [
+      "software export",
+      "technical services",
+      "repealed",
+      "convertible foreign exchange"
+    ]
+  },
+  {
+    "section_id": "80HHF",
+    "title": "Deduction in respect of profits from export of film, television, music, and related software (Repealed)",
+    "active": false,
+    "valid_upto_ay": "2004-05",
+    "applicable_to": [
+      "company",
+      "individual",
+      "HUF",
+      "firm"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Sunset Section: No deduction allowed from Assessment Year 2005-06 onwards.",
+      "Applied to export of film, music, television software, and telecast rights.",
+      "Deduction was phased out: 80% (AY 2001-02) to 30% (AY 2004-05), then 0%."
+    ],
+    "keywords": [
+      "media export",
+      "film software",
+      "telecast rights",
+      "repealed"
+    ]
+  },
+  {
+    "section_id": "80-I",
+    "title": "Deduction in respect of profits and gains from industrial undertakings, ships, hotels, etc. (Repealed)",
+    "active": false,
+    "valid_upto_ay": "1990-91",
+    "applicable_to": [
+      "individual",
+      "HUF",
+      "company",
+      "firm",
+      "co-operative society"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Repealed/Inoperative Section.",
+      "Applied to industrial undertakings established before April 1, 1991.",
+      "Superseded by Sections 80-IA and 80-IB."
+    ],
+    "keywords": [
+      "repealed",
+      "industrial undertaking",
+      "ship",
+      "hotel business"
+    ]
+  },
+  {
+    "section_id": "80-IA",
+    "title": "Deduction in respect of profits and gains from certain undertakings or enterprises (Infrastructure)",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "company",
+      "firm",
+      "AOP",
+      "BOI"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Eligible Business: Infrastructure facility, Telecommunication services, Power generation/transmission/distribution.",
+      "Sunset Clause: New infrastructure activity must have started on or before 31.03.2017.",
+      "Deduction: 100% of profits for 10 consecutive assessment years out of 15/20 years.",
+      "Mandatory Audit: Form 10CCB required.",
+      "No new claims for businesses commencing after 01.04.2017 (except for power sector where dates vary slightly but are generally closed for new entrants)."
+    ],
+    "keywords": [
+      "infrastructure",
+      "power generation",
+      "telecom",
+      "tax holiday",
+      "100 percent deduction"
+    ]
+  },
+  {
+    "section_id": "80-IAB",
+    "title": "Deduction in respect of profits and gains from business of developing Special Economic Zones (SEZs)",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "company",
+      "firm",
+      "AOP",
+      "BOI"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [
+      "80-IA"
+    ],
+    "co_claimable_with": [],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Available to Developers of SEZs notified on or after 01.04.2005.",
+      "Sunset Clause: Development must have commenced on or before 31.03.2017.",
+      "Deduction: 100% of profits for 10 consecutive assessment years out of 15 years.",
+      "If development started after 01.04.2017, no deduction is available."
+    ],
+    "keywords": [
+      "SEZ developer",
+      "special economic zone",
+      "tax holiday",
+      "infrastructure",
+      "100 percent deduction"
+    ]
+  }
+]
+[
+  {
+    "section_id": "80-IAC",
+    "title": "Special provision in respect of specified business (Eligible Start-ups)",
+    "active": true,
+    "valid_upto_ay": "2031-32",
+    "applicable_to": [
+      "company",
+      "LLP"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Available to Eligible Start-ups incorporated between 01.04.2016 and 31.03.2030.",
+      "Must hold a Certificate of Eligible Business from the Inter-Ministerial Board of Certification.",
+      "Total turnover must not exceed ₹100 Crores in the previous year for which deduction is claimed.",
+      "Deduction: 100% of profits for 3 consecutive assessment years out of 10 years from incorporation.",
+      "Not available if the company opts for concessional tax rates under Section 115BAA or 115BAB."
+    ],
+    "keywords": [
+      "startup",
+      "tax holiday",
+      "100 percent deduction",
+      "IMB certification",
+      "3 years"
+    ]
+  },
+  {
+    "section_id": "80-IB",
+    "title": "Deduction in respect of profits and gains from certain industrial undertakings other than infrastructure development undertakings (Repealed/Expired)",
+    "active": false,
+    "valid_upto_ay": "2016-17",
+    "applicable_to": [
+      "company",
+      "firm",
+      "AOP",
+      "BOI",
+      "co-operative society"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Sunset Section: Most clauses expired by 31.03.2012 or earlier.",
+      "Applied to industrial undertakings in backward areas, scientific R&D, mineral oil, housing projects, cold chain facilities, etc.",
+      "Deduction period was generally 5 to 10 years, which has now expired for all eligible units."
+    ],
+    "keywords": [
+      "repealed",
+      "industrial undertaking",
+      "backward area",
+      "scientific research",
+      "housing project"
+    ]
+  },
+  {
+    "section_id": "80-IC",
+    "title": "Special provisions in respect of certain undertakings or enterprises in special category States (Repealed/Expired)",
+    "active": false,
+    "valid_upto_ay": "2021-22",
+    "applicable_to": [
+      "company",
+      "firm",
+      "AOP",
+      "BOI"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [
+      "80-IE"
+    ],
+    "co_claimable_with": [],
+    "conditions": [
+      "Sunset Section: Deduction window expired.",
+      "Applied to units in Sikkim, Himachal Pradesh, Uttarakhand, and North-Eastern States established before 2007/2012.",
+      "Allowed 100% deduction for 10 years (or 5 years 100% + 5 years 25%/30%).",
+      "Last possible claim year was AY 2021-22 (for units established on 31.03.2012)."
+    ],
+    "keywords": [
+      "repealed",
+      "north east",
+      "himachal pradesh",
+      "uttarakhand",
+      "sikkim",
+      "tax holiday"
+    ]
+  }
+]
+[
+  {
+    "section_id": "80-IE",
+    "title": "Deduction in respect of certain undertakings in North-Eastern States (Expired for new units)",
+    "active": false,
+    "valid_upto_ay": "2026-27",
+    "applicable_to": [
+      "company",
+      "firm",
+      "AOP",
+      "BOI",
+      "individual",
+      "HUF"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [
+      "80-IA",
+      "80-IB",
+      "80-IC"
+    ],
+    "co_claimable_with": [],
+    "conditions": [
+      "Sunset Section: Eligible activity must have commenced between 01.04.2007 and 31.03.2017.",
+      "100% deduction for 10 assessment years from the initial assessment year.",
+      "No deduction available for units established after 01.04.2017."
+    ],
+    "keywords": [
+      "north east",
+      "tax holiday",
+      "sikkim",
+      "manufacturing"
+    ]
+  },
+  {
+    "section_id": "80JJA",
+    "title": "Deduction in respect of profits and gains from business of processing bio-degradable waste",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "all_assessees"
+    ],
+    "available_in_new_regime": true,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Available under BOTH Old and New Tax Regimes.",
+      "Business: Collecting/Processing bio-degradable waste for generating power, bio-fertilizers, bio-gas, etc.",
+      "Deduction: 100% of profits for 5 consecutive assessment years."
+    ],
+    "keywords": [
+      "bio degradable waste",
+      "green energy",
+      "organic manure",
+      "100 percent deduction"
+    ]
+  },
+  {
+    "section_id": "80JJAA",
+    "title": "Deduction in respect of employment of new employees",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "company",
+      "firm",
+      "AOP",
+      "individual",
+      "HUF"
+    ],
+    "available_in_new_regime": true,
+    "max_limit_inr": null,
+    "dependencies": [
+      "44AB"
+    ],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Available under BOTH Old and New Tax Regimes.",
+      "Applies to assessees subject to tax audit u/s 44AB.",
+      "Deduction: 30% of additional employee cost for 3 assessment years.",
+      "Wage Limit: Employee salary must not exceed ₹25,000 per month.",
+      "Min Employment: 240 days (150 days for apparel/footwear/leather products)."
+    ],
+    "keywords": [
+      "new employment",
+      "job creation",
+      "30 percent deduction",
+      "wage limit"
+    ]
+  },
+  {
+    "section_id": "80LA",
+    "title": "Deductions in respect of certain incomes of Offshore Banking Units and IFSC",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "scheduled bank",
+      "foreign bank",
+      "IFSC unit"
+    ],
+    "available_in_new_regime": true,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Available under BOTH Old and New Tax Regimes.",
+      "IFSC Units: 100% deduction for any 10 consecutive years out of 15 years.",
+      "Eligible Income: Business income from IFSC unit, capital gains from aircraft/ship leasing.",
+      "Requires Form 10CCF certification."
+    ],
+    "keywords": [
+      "IFSC",
+      "offshore banking",
+      "tax holiday",
+      "GIFT city"
+    ]
+  },
+  {
+    "section_id": "80M",
+    "title": "Deduction in respect of inter-corporate dividends",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "domestic_company"
+    ],
+    "available_in_new_regime": true,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Available under BOTH Old and New Tax Regimes (including 115BAA/115BAB companies).",
+      "Deduction equal to dividend received from another domestic/foreign company/business trust.",
+      "Limited to the amount of dividend distributed by the assessee company on or before the due date (one month prior to 139(1) deadline)."
+    ],
+    "keywords": [
+      "inter corporate dividend",
+      "dividend distribution",
+      "double taxation",
+      "domestic company"
+    ]
+  }
+]
+[
+  {
+    "section_id": "80-O",
+    "title": "Deduction in respect of royalties, etc., from certain foreign enterprises (Repealed)",
+    "active": false,
+    "valid_upto_ay": "2004-05",
+    "applicable_to": [
+      "company",
+      "individual",
+      "HUF",
+      "firm"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Sunset Section: Deduction phase-out completed by AY 2004-05.",
+      "Applied to royalties/fees for technical services received in convertible foreign exchange from foreign governments/enterprises.",
+      "No deduction allowed from AY 2005-06 onwards."
+    ],
+    "keywords": [
+      "royalty",
+      "patent",
+      "foreign enterprise",
+      "repealed",
+      "convertible foreign exchange"
+    ]
+  },
+  {
+    "section_id": "80P",
+    "title": "Deduction in respect of income of co-operative societies",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "co-operative society"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Not available if the co-operative society opts for the alternative tax regime u/s 115BAD.",
+      "100% Deduction for specific activities: Banking/Credit facilities for members, Cottage Industry, Marketing of agricultural produce of members, Purchase of agricultural implements/seeds/livestock for members, Processing of agricultural produce (without power), Fishing/allied activities.",
+      "Primary Co-operative Societies: Deduction for supplying milk/oilseeds/fruits/vegetables to federal societies/Govt.",
+      "Other Activities: Deduction up to ₹1,00,000 (Consumer Co-ops) or ₹50,000 (Others).",
+      "Interest/Dividend income from other co-operative societies is fully deductible.",
+      "Income from letting of godowns/warehouses for storage/processing of commodities is fully deductible."
+    ],
+    "keywords": [
+      "co-operative society",
+      "banking business",
+      "cottage industry",
+      "agricultural produce",
+      "godown rent"
+    ]
+  },
+  {
+    "section_id": "80PA",
+    "title": "Deduction in respect of certain income of Producer Companies",
+    "active": true,
+    "valid_upto_ay": "2024-25",
+    "applicable_to": [
+      "producer_company"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Available for Assessment Years 2019-20 to 2024-25.",
+      "Total Turnover must be less than ₹100 Crore.",
+      "Eligible Business: Marketing/processing of agricultural produce of members, or purchase of agricultural inputs for members.",
+      "Deduction: 100% of profits attributable to eligible business.",
+      "Not available if opting for concessional tax rates u/s 115BAA or 115BAB."
+    ],
+    "keywords": [
+      "producer company",
+      "agricultural marketing",
+      "100 percent deduction",
+      "turnover limit"
+    ]
+  },
+  {
+    "section_id": "80R",
+    "title": "Deduction in respect of remuneration from certain foreign sources in the case of professors, teachers, etc. (Repealed)",
+    "active": false,
+    "valid_upto_ay": "2004-05",
+    "applicable_to": [
+      "individual"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Sunset Section: Deduction phase-out completed by AY 2004-05.",
+      "Applied to remuneration received by Indian citizens for teaching/research services outside India.",
+      "No deduction allowed from AY 2005-06 onwards."
+    ],
+    "keywords": [
+      "professor",
+      "teacher",
+      "foreign university",
+      "repealed",
+      "remuneration"
+    ]
+  },
+  {
+    "section_id": "80Q",
+    "title": "Deduction in respect of profits and gains from the business of publication of books (Repealed)",
+    "active": false,
+    "valid_upto_ay": "1996-97",
+    "applicable_to": [
+      "individual",
+      "HUF",
+      "company",
+      "firm"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Repealed/Expired Section.",
+      "Applied to profits from printing and publication of books for AY 1992-93 to 1996-97.",
+      "No longer operative."
+    ],
+    "keywords": [
+      "book publication",
+      "printing",
+      "repealed"
+    ]
+  }
+]
+[
+  {
+    "section_id": "80QQA",
+    "title": "Deduction in respect of professional income of authors of text books in Indian languages (Repealed)",
+    "active": false,
+    "valid_upto_ay": "1996-97",
+    "applicable_to": [
+      "individual",
+      "resident"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Repealed/Expired Section.",
+      "Applied to lump sum consideration or royalties for books in Schedule VIII languages or dictionaries/textbooks.",
+      "Operative only for specified periods ending AY 1996-97."
+    ],
+    "keywords": [
+      "repealed",
+      "author",
+      "indian language",
+      "textbook"
+    ]
+  },
+  {
+    "section_id": "80QQB",
+    "title": "Deduction in respect of royalty income on books",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual",
+      "resident"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 300000,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80C",
+      "80D",
+      "80G"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Available to Resident Individual Authors (including joint authors).",
+      "Eligible Books: Literary, artistic, or scientific nature (Excludes textbooks, diaries, journals, etc.).",
+      "Deduction Limit: Lower of ₹3,00,000 OR Gross Royalty Income.",
+      "Royalties in excess of 15% of the value of books sold are ignored (unless received as lump sum in lieu of all rights).",
+      "Foreign Income: Must be remitted to India in convertible foreign exchange within 6 months.",
+      "Mandatory: Filing of Form 10CCD."
+    ],
+    "keywords": [
+      "royalty",
+      "author",
+      "books",
+      "3 lakh limit",
+      "literary work"
+    ]
+  },
+  {
+    "section_id": "80R",
+    "title": "Deduction in respect of remuneration from certain foreign sources in the case of professors, teachers, etc. (Repealed)",
+    "active": false,
+    "valid_upto_ay": "2004-05",
+    "applicable_to": [
+      "individual",
+      "citizen_of_india"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Sunset Section: Deduction phase-out completed by AY 2004-05.",
+      "Applied to remuneration received by Indian citizens for teaching/research services outside India.",
+      "No deduction allowed from AY 2005-06 onwards."
+    ],
+    "keywords": [
+      "professor",
+      "teacher",
+      "foreign university",
+      "repealed",
+      "remuneration"
+    ]
+  },
+  {
+    "section_id": "80RR",
+    "title": "Deduction in respect of professional income from foreign sources in certain cases (Repealed)",
+    "active": false,
+    "valid_upto_ay": "2004-05",
+    "applicable_to": [
+      "individual",
+      "resident"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Sunset Section: Deduction phase-out completed by AY 2004-05.",
+      "Applied to authors, playwrights, artists, musicians, actors, or sportsmen for services rendered outside India.",
+      "No deduction allowed from AY 2005-06 onwards."
+    ],
+    "keywords": [
+      "artist",
+      "musician",
+      "sportsman",
+      "foreign income",
+      "repealed"
+    ]
+  },
+  {
+    "section_id": "80RRA",
+    "title": "Deduction in respect of remuneration received for services rendered outside India (Repealed)",
+    "active": false,
+    "valid_upto_ay": "2004-05",
+    "applicable_to": [
+      "individual",
+      "citizen_of_india"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": null,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [],
+    "conditions": [
+      "Sunset Section: Deduction phase-out completed by AY 2004-05.",
+      "Applied to remuneration received in foreign currency by 'technicians' or government-sponsored employees for services outside India.",
+      "No deduction allowed from AY 2005-06 onwards."
+    ],
+    "keywords": [
+      "technician",
+      "foreign service",
+      "repealed",
+      "remuneration"
+    ]
+  }
+]
+[
+  {
+    "section_id": "80RRB",
+    "title": "Deduction in respect of royalty on patents",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual",
+      "resident"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 300000,
+    "dependencies": [],
+    "mutual_exclusions": [],
+    "co_claimable_with": [
+      "80C",
+      "80D",
+      "80G"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Available to Resident Individuals who are registered as the true and first inventor (patentee).",
+      "Eligible Income: Royalty from patents registered on or after 01.04.2003 under the Patents Act, 1970.",
+      "Deduction Limit: Lower of ₹3,00,000 OR Gross Royalty Income.",
+      "Foreign Income: Must be remitted to India in convertible foreign exchange within 6 months.",
+      "Mandatory: Filing of Form 10CCE."
+    ],
+    "keywords": [
+      "patent royalty",
+      "inventor",
+      "3 lakh limit",
+      "intellectual property"
+    ]
+  },
+  {
+    "section_id": "80TTA",
+    "title": "Deduction in respect of interest on deposits in savings account",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual",
+      "HUF"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 10000,
+    "dependencies": [],
+    "mutual_exclusions": [
+      "80TTB"
+    ],
+    "co_claimable_with": [
+      "80C",
+      "80D"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Applicable to Individuals (below 60 years) and HUFs.",
+      "Eligible Income: Interest earned on Savings Accounts (Bank, Co-op Bank, Post Office).",
+      "Interest from Fixed Deposits (Time Deposits) is NOT eligible.",
+      "Maximum deduction: ₹10,000 per financial year."
+    ],
+    "keywords": [
+      "savings interest",
+      "10k limit",
+      "bank interest"
+    ]
+  },
+  {
+    "section_id": "80TTB",
+    "title": "Deduction in respect of interest on deposits in case of senior citizens",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual",
+      "senior_citizen"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 50000,
+    "dependencies": [],
+    "mutual_exclusions": [
+      "80TTA"
+    ],
+    "co_claimable_with": [
+      "80C",
+      "80D"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Applicable only to Resident Senior Citizens (age 60 years or more).",
+      "Eligible Income: Interest on Savings Accounts AND Fixed Deposits/Recurring Deposits.",
+      "Maximum deduction: ₹50,000 per financial year.",
+      "No TDS u/s 194A is deducted on interest up to ₹50,000 for senior citizens."
+    ],
+    "keywords": [
+      "senior citizen",
+      "fd interest",
+      "50k limit",
+      "savings interest"
+    ]
+  },
+  {
+    "section_id": "80U",
+    "title": "Deduction in case of a person with disability",
+    "active": true,
+    "valid_upto_ay": null,
+    "applicable_to": [
+      "individual",
+      "resident"
+    ],
+    "available_in_new_regime": false,
+    "max_limit_inr": 125000,
+    "dependencies": [],
+    "mutual_exclusions": [
+      "80DD"
+    ],
+    "co_claimable_with": [
+      "80C",
+      "80D"
+    ],
+    "conditions": [
+      "Not available under the New Tax Regime (Section 115BAC).",
+      "Available to a Resident Individual who suffers from a disability (at least 40%).",
+      "Flat Deduction: ₹75,000 for normal disability (40% to 79%).",
+      "Severe Disability: Flat ₹1,25,000 for severe disability (80% or more).",
+      "Mandatory: Certificate from medical authority (Form 10-IA for certain disabilities).",
+      "Cannot claim both 80U (self) and 80DD (dependent) for the same person."
+    ],
+    "keywords": [
+      "disability",
+      "physically handicapped",
+      "severe disability",
+      "flat deduction"
+    ]
+  }
+]
